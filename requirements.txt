@@ -1,7 +1,7 @@
 # API Dependencies
 requests>=2.34.2
 beautifulsoup4>=4.15.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 werkzeug>=3.1.9
 jaraco.context>=6.1.2
 wheel>=0.48.0
